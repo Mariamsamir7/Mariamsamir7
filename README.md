@@ -45,30 +45,10 @@
   <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,bootstrap" />
 </p>
 
-<h3 align="center">State Management & Validation</h3>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Zustand-443E38?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/React_Query-FF4154?style=for-the-badge&logo=reactquery&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Zod-3068B7?style=for-the-badge"/>
-</p>
-
 <h3 align="center">Tools</h3>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=git,github,vscode,figma" />
-</p>
-
----
-
-<h2 align="center">💡 What I Do</h2>
-
-<p align="center">
-  Responsive Web Design • Reusable Components
-  <br/>
-  API Integration • State Management
-  <br/>
-  Clean Code • User Experience
 </p>
 
 ---
